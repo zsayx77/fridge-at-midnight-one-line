@@ -2,8 +2,9 @@
 from pathlib import Path
 
 LINE = (
-    "At midnight I open the fridge and eat a cold slice of cheese "
-    "standing up, like a raccoon who somehow got approved for a mortgage."
+    "At midnight I open the fridge and eat a slice of cheese straight "
+    "from the packet, standing up like a raccoon with a surprisingly "
+    "good credit score."
 )
 
 
